@@ -180,10 +180,10 @@ IB220C;Men's pique polo shirt;Ideal Sky Blue;M;94353;94311;30/12/2026;600;IB220C
 IB220C;Men's pique polo shirt;Ideal Sky Blue;L;94353;94315;30/12/2026;600;IB220C_94353_94315
 IB220C;Men's pique polo shirt;Ideal Sky Blue;XL;94353;94317;30/12/2026;650;IB220C_94353_94317
 IB220C;Men's pique polo shirt;Ideal Sky Blue;XXL;94353;94321;30/12/2026;100;IB220C_94353_94321
+IB220CX;Men's pique polo shirt;Ideal Black;3XL;94334;94325;30/12/2026;95;IB220CX_94334_94325
 IB220CX;Men's pique polo shirt;Ideal Black;3XL;94334;94325;31/03/2027;50;IB220CX_94334_94325
 IB220CX;Men's pique polo shirt;Ideal Black;3XL;94334;94325;10/06/2027;1450;IB220CX_94334_94325
 IB220CX;Men's pique polo shirt;Ideal Black;3XL;94334;94325;28/07/2027;200;IB220CX_94334_94325
-IB220CX;Men's pique polo shirt;Ideal Black;3XL;94334;94325;;95;IB220CX_94334_94325
 IB220CX;Men's pique polo shirt;Ideal Black;4XL;94334;94326;28/07/2027;100;IB220CX_94334_94326
 IB220CX;Men's pique polo shirt;Ideal Black;5XL;94334;94331;28/07/2027;100;IB220CX_94334_94331
 IB220CX;Men's pique polo shirt;Ideal Navy;3XL;94343;94325;30/12/2026;1350;IB220CX_94343_94325
@@ -223,8 +223,11 @@ IB221C;Ladies' pique polo shirt;Ideal Black;L;94380;94365;10/06/2027;800;IB221C_
 IB221C;Ladies' pique polo shirt;Ideal Black;XL;94380;94369;28/12/2026;250;IB221C_94380_94369
 IB221C;Ladies' pique polo shirt;Ideal Black;XL;94380;94369;10/06/2027;200;IB221C_94380_94369
 IB221C;Ladies' pique polo shirt;Ideal Burgundy;XS;94381;94356;28/12/2026;50;IB221C_94381_94356
+IB221C;Ladies' pique polo shirt;Ideal Burgundy;S;94381;94360;28/12/2026;250;IB221C_94381_94360
 IB221C;Ladies' pique polo shirt;Ideal Burgundy;S;94381;94360;10/06/2027;450;IB221C_94381_94360
+IB221C;Ladies' pique polo shirt;Ideal Burgundy;M;94381;94362;28/12/2026;450;IB221C_94381_94362
 IB221C;Ladies' pique polo shirt;Ideal Burgundy;M;94381;94362;10/06/2027;1000;IB221C_94381_94362
+IB221C;Ladies' pique polo shirt;Ideal Burgundy;L;94381;94365;28/12/2026;300;IB221C_94381_94365
 IB221C;Ladies' pique polo shirt;Ideal Burgundy;L;94381;94365;10/06/2027;950;IB221C_94381_94365
 IB221C;Ladies' pique polo shirt;Ideal Burgundy;XL;94381;94369;28/12/2026;300;IB221C_94381_94369
 IB221C;Ladies' pique polo shirt;Ideal Burgundy;XL;94381;94369;10/06/2027;100;IB221C_94381_94369
@@ -307,7 +310,9 @@ IB223CX;Ladies' pique long sleeves polo shirt;Ideal Navy;3XL;94463;94456;28/07/2
 IB223X;Ladies' pique long sleeves polo shirt;Ideal White;XXL;94468;94454;28/07/2027;200;IB223X_94468_94454
 IB223X;Ladies' pique long sleeves polo shirt;Ideal White;3XL;94468;94458;28/07/2027;200;IB223X_94468_94458
 IB290;Men's pique LSL polo shirt;Ideal White;XS;94511;94471;28/07/2027;150;IB290_94511_94471
+IB290;Men's pique LSL polo shirt;Ideal White;S;94511;94472;28/12/2026;250;IB290_94511_94472
 IB290;Men's pique LSL polo shirt;Ideal White;S;94511;94472;28/07/2027;250;IB290_94511_94472
+IB290;Men's pique LSL polo shirt;Ideal White;M;94511;94477;28/12/2026;1050;IB290_94511_94477
 IB290;Men's pique LSL polo shirt;Ideal White;M;94511;94477;28/07/2027;300;IB290_94511_94477
 IB290;Men's pique LSL polo shirt;Ideal White;L;94511;94478;28/12/2026;900;IB290_94511_94478
 IB290;Men's pique LSL polo shirt;Ideal White;L;94511;94478;28/07/2027;450;IB290_94511_94478
@@ -330,6 +335,7 @@ IB290C;Men's pique LSL polo shirt;Ideal Black;XL;94497;94481;28/07/2027;1150;IB2
 IB290C;Men's pique LSL polo shirt;Ideal Black;XXL;94497;94485;28/07/2027;3535;IB290C_94497_94485
 IB290C;Men's pique LSL polo shirt;Ideal Navy;S;94501;94473;28/12/2026;300;IB290C_94501_94473
 IB290C;Men's pique LSL polo shirt;Ideal Navy;M;94501;94475;28/12/2026;1250;IB290C_94501_94475
+IB290C;Men's pique LSL polo shirt;Ideal Navy;XL;94501;94481;28/12/2026;1000;IB290C_94501_94481
 IB290C;Men's pique LSL polo shirt;Ideal Sand;S;94509;94473;28/12/2026;150;IB290C_94509_94473
 IB290C;Men's pique LSL polo shirt;Ideal Sand;S;94509;94473;28/07/2027;150;IB290C_94509_94473
 IB290C;Men's pique LSL polo shirt;Ideal Sand;M;94509;94475;28/12/2026;600;IB290C_94509_94475
@@ -407,16 +413,16 @@ IB295C;Men's pique polo shirt;Ideal Black;L;96805;96785;26/03/2027;6400;IB295C_9
 IB295C;Men's pique polo shirt;Ideal Black;L;96805;96785;31/03/2027;3250;IB295C_96805_96785
 IB295C;Men's pique polo shirt;Ideal Black;L;96805;96785;10/06/2027;8700;IB295C_96805_96785
 IB295C;Men's pique polo shirt;Ideal Black;L;96805;96785;28/07/2027;4700;IB295C_96805_96785
+IB295C;Men's pique polo shirt;Ideal Black;XL;96805;96787;30/12/2026;850;IB295C_96805_96787
 IB295C;Men's pique polo shirt;Ideal Black;XL;96805;96787;26/03/2027;4600;IB295C_96805_96787
 IB295C;Men's pique polo shirt;Ideal Black;XL;96805;96787;31/03/2027;1900;IB295C_96805_96787
 IB295C;Men's pique polo shirt;Ideal Black;XL;96805;96787;10/06/2027;6500;IB295C_96805_96787
 IB295C;Men's pique polo shirt;Ideal Black;XL;96805;96787;28/07/2027;3450;IB295C_96805_96787
-IB295C;Men's pique polo shirt;Ideal Black;XL;96805;96787;;850;IB295C_96805_96787
+IB295C;Men's pique polo shirt;Ideal Black;XXL;96805;96791;30/12/2026;850;IB295C_96805_96791
 IB295C;Men's pique polo shirt;Ideal Black;XXL;96805;96791;26/03/2027;1750;IB295C_96805_96791
 IB295C;Men's pique polo shirt;Ideal Black;XXL;96805;96791;31/03/2027;1100;IB295C_96805_96791
 IB295C;Men's pique polo shirt;Ideal Black;XXL;96805;96791;10/06/2027;3700;IB295C_96805_96791
 IB295C;Men's pique polo shirt;Ideal Black;XXL;96805;96791;28/07/2027;1400;IB295C_96805_96791
-IB295C;Men's pique polo shirt;Ideal Black;XXL;96805;96791;;850;IB295C_96805_96791
 IB295C;Men's pique polo shirt;Ideal Burgundy;S;96808;96779;28/12/2026;100;IB295C_96808_96779
 IB295C;Men's pique polo shirt;Ideal Burgundy;S;96808;96779;10/06/2027;400;IB295C_96808_96779
 IB295C;Men's pique polo shirt;Ideal Burgundy;M;96808;96781;28/12/2026;200;IB295C_96808_96781
@@ -736,10 +742,12 @@ IB300;Mercury men's polyester t-shirt;Ideal Black;XL;94708;94699;23/08/2027;2200
 IB300;Mercury men's polyester t-shirt;Ideal Black;XXL;94708;94702;28/12/2026;1400;IB300_94708_94702
 IB300;Mercury men's polyester t-shirt;Ideal Black;XXL;94708;94702;24/06/2027;1900;IB300_94708_94702
 IB300;Mercury men's polyester t-shirt;Ideal Black;XXL;94708;94702;23/08/2027;1000;IB300_94708_94702
+IB300;Mercury men's polyester t-shirt;Ideal Fuchsia;XS;94711;94691;28/12/2026;300;IB300_94711_94691
 IB300;Mercury men's polyester t-shirt;Ideal Fuchsia;S;94711;94694;28/12/2026;6300;IB300_94711_94694
 IB300;Mercury men's polyester t-shirt;Ideal Fuchsia;M;94711;94695;28/12/2026;12700;IB300_94711_94695
 IB300;Mercury men's polyester t-shirt;Ideal Fuchsia;L;94711;94698;28/12/2026;11600;IB300_94711_94698
 IB300;Mercury men's polyester t-shirt;Ideal Fuchsia;XL;94711;94699;28/12/2026;6700;IB300_94711_94699
+IB300;Mercury men's polyester t-shirt;Ideal Fuchsia;XXL;94711;94702;28/12/2026;2100;IB300_94711_94702
 IB300;Mercury men's polyester t-shirt;Ideal Gold;XS;94712;94691;15/01/2027;300;IB300_94712_94691
 IB300;Mercury men's polyester t-shirt;Ideal Gold;XS;94712;94691;22/04/2027;300;IB300_94712_94691
 IB300;Mercury men's polyester t-shirt;Ideal Gold;XS;94712;94691;23/08/2027;300;IB300_94712_94691
@@ -864,6 +872,7 @@ IB300;Mercury men's polyester t-shirt;Ideal Royal Blue;XL;94718;94699;11/03/2027
 IB300;Mercury men's polyester t-shirt;Ideal Royal Blue;XL;94718;94699;22/04/2027;800;IB300_94718_94699
 IB300;Mercury men's polyester t-shirt;Ideal Royal Blue;XL;94718;94699;24/06/2027;1100;IB300_94718_94699
 IB300;Mercury men's polyester t-shirt;Ideal Royal Blue;XL;94718;94699;23/08/2027;1100;IB300_94718_94699
+IB300;Mercury men's polyester t-shirt;Ideal Royal Blue;XXL;94718;94702;28/12/2026;300;IB300_94718_94702
 IB300;Mercury men's polyester t-shirt;Ideal Royal Blue;XXL;94718;94702;15/01/2027;800;IB300_94718_94702
 IB300;Mercury men's polyester t-shirt;Ideal Royal Blue;XXL;94718;94702;11/03/2027;800;IB300_94718_94702
 IB300;Mercury men's polyester t-shirt;Ideal Royal Blue;XXL;94718;94702;22/04/2027;100;IB300_94718_94702
@@ -882,6 +891,7 @@ IB300;Mercury men's polyester t-shirt;Ideal White;M;94719;94695;11/03/2027;6000;
 IB300;Mercury men's polyester t-shirt;Ideal White;M;94719;94695;22/04/2027;5000;IB300_94719_94695
 IB300;Mercury men's polyester t-shirt;Ideal White;M;94719;94695;24/06/2027;10000;IB300_94719_94695
 IB300;Mercury men's polyester t-shirt;Ideal White;M;94719;94695;23/08/2027;5200;IB300_94719_94695
+IB300;Mercury men's polyester t-shirt;Ideal White;L;94719;94698;28/12/2026;7100;IB300_94719_94698
 IB300;Mercury men's polyester t-shirt;Ideal White;L;94719;94698;11/03/2027;8000;IB300_94719_94698
 IB300;Mercury men's polyester t-shirt;Ideal White;L;94719;94698;22/04/2027;6000;IB300_94719_94698
 IB300;Mercury men's polyester t-shirt;Ideal White;L;94719;94698;24/06/2027;10300;IB300_94719_94698
@@ -938,6 +948,7 @@ IB300X;Mercury men's polyester t-shirt;Ideal Black;3XL;96988;96986;23/08/2027;50
 IB300X;Mercury men's polyester t-shirt;Ideal Black;4XL;96988;97013;28/12/2026;300;IB300X_96988_97013
 IB300X;Mercury men's polyester t-shirt;Ideal Black;4XL;96988;97013;23/08/2027;50;IB300X_96988_97013
 IB300X;Mercury men's polyester t-shirt;Ideal Fuchsia;3XL;96995;96986;28/12/2026;850;IB300X_96995_96986
+IB300X;Mercury men's polyester t-shirt;Ideal Fuchsia;4XL;96995;97013;28/12/2026;250;IB300X_96995_97013
 IB300X;Mercury men's polyester t-shirt;Ideal Gold;3XL;96997;96986;15/01/2027;50;IB300X_96997_96986
 IB300X;Mercury men's polyester t-shirt;Ideal Gold;3XL;96997;96986;22/04/2027;100;IB300X_96997_96986
 IB300X;Mercury men's polyester t-shirt;Ideal Gold;3XL;96997;96986;23/08/2027;200;IB300X_96997_96986
@@ -969,7 +980,9 @@ IB301;Mercury ladies' polyester t-shirt;Ideal Atoll Blue;XL;94726;94724;28/12/20
 IB301;Mercury ladies' polyester t-shirt;Ideal Black;XS;94727;94720;28/12/2026;200;IB301_94727_94720
 IB301;Mercury ladies' polyester t-shirt;Ideal Black;S;94727;94721;28/12/2026;800;IB301_94727_94721
 IB301;Mercury ladies' polyester t-shirt;Ideal Black;M;94727;94722;28/12/2026;1400;IB301_94727_94722
+IB301;Mercury ladies' polyester t-shirt;Ideal Black;L;94727;94723;28/12/2026;600;IB301_94727_94723
 IB301;Mercury ladies' polyester t-shirt;Ideal Black;XL;94727;94724;28/12/2026;300;IB301_94727_94724
+IB301;Mercury ladies' polyester t-shirt;Ideal Black;XXL;94727;94725;28/12/2026;100;IB301_94727_94725
 IB301;Mercury ladies' polyester t-shirt;Ideal Fuchsia;S;94728;94721;28/12/2026;400;IB301_94728_94721
 IB301;Mercury ladies' polyester t-shirt;Ideal Fuchsia;M;94728;94722;28/12/2026;400;IB301_94728_94722
 IB301;Mercury ladies' polyester t-shirt;Ideal Fuchsia;L;94728;94723;28/12/2026;100;IB301_94728_94723
@@ -1173,6 +1186,7 @@ IB310A;iDeal150 Men's tubular t-shirt;Ideal Ash Heather;XXL;94770;94759;28/12/20
 IB310A;iDeal150 Men's tubular t-shirt;Ideal Ash Heather;XXL;94770;94759;29/01/2027;700;IB310A_94770_94759
 IB310A;iDeal150 Men's tubular t-shirt;Ideal Ash Heather;XXL;94770;94759;26/03/2027;500;IB310A_94770_94759
 IB310A;iDeal150 Men's tubular t-shirt;Ideal Oxford Grey;XS;94793;94743;28/12/2026;400;IB310A_94793_94743
+IB310A;iDeal150 Men's tubular t-shirt;Ideal Oxford Grey;S;94793;94747;28/12/2026;1900;IB310A_94793_94747
 IB310A;iDeal150 Men's tubular t-shirt;Ideal Oxford Grey;S;94793;94747;26/04/2027;200;IB310A_94793_94747
 IB310A;iDeal150 Men's tubular t-shirt;Ideal Oxford Grey;S;94793;94747;25/06/2027;600;IB310A_94793_94747
 IB310A;iDeal150 Men's tubular t-shirt;Ideal Oxford Grey;M;94793;94749;28/12/2026;4000;IB310A_94793_94749
@@ -1250,6 +1264,7 @@ IB310C;iDeal150 Men's tubular t-shirt;Ideal Black;M;94774;94750;26/05/2027;29800
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Black;M;94774;94750;24/06/2027;15500;IB310C_94774_94750
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Black;M;94774;94750;25/06/2027;29600;IB310C_94774_94750
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Black;M;94774;94750;;11700;IB310C_94774_94750
+IB310C;iDeal150 Men's tubular t-shirt;Ideal Black;L;94774;94754;28/12/2026;53900;IB310C_94774_94754
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Black;L;94774;94754;15/01/2027;27200;IB310C_94774_94754
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Black;L;94774;94754;11/02/2027;3300;IB310C_94774_94754
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Black;L;94774;94754;24/02/2027;9900;IB310C_94774_94754
@@ -1399,6 +1414,7 @@ IB310C;iDeal150 Men's tubular t-shirt;Ideal Gold;XXL;94784;94760;29/01/2027;970;
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Gold;XXL;94784;94760;24/02/2027;30;IB310C_94784_94760
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Gold;XXL;94784;94760;26/03/2027;300;IB310C_94784_94760
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Kelly Green;XS;94787;94744;28/12/2026;300;IB310C_94787_94744
+IB310C;iDeal150 Men's tubular t-shirt;Ideal Kelly Green;S;94787;94748;28/12/2026;1800;IB310C_94787_94748
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Kelly Green;S;94787;94748;29/01/2027;300;IB310C_94787_94748
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Kelly Green;M;94787;94750;28/12/2026;4500;IB310C_94787_94750
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Kelly Green;M;94787;94750;29/01/2027;700;IB310C_94787_94750
@@ -1436,6 +1452,7 @@ IB310C;iDeal150 Men's tubular t-shirt;Ideal Navy;M;94789;94750;26/03/2027;10500;
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Navy;M;94789;94750;26/04/2027;10700;IB310C_94789_94750
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Navy;M;94789;94750;26/05/2027;23500;IB310C_94789_94750
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Navy;M;94789;94750;;17700;IB310C_94789_94750
+IB310C;iDeal150 Men's tubular t-shirt;Ideal Navy;L;94789;94754;28/12/2026;5000;IB310C_94789_94754
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Navy;L;94789;94754;07/01/2027;17500;IB310C_94789_94754
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Navy;L;94789;94754;15/01/2027;20500;IB310C_94789_94754
 IB310C;iDeal150 Men's tubular t-shirt;Ideal Navy;L;94789;94754;11/02/2027;11400;IB310C_94789_94754
@@ -1743,6 +1760,7 @@ IB310X;iDeal150 Men's tubular t-shirt;Ideal White;4XL;94808;94766;26/04/2027;200
 IB310X;iDeal150 Men's tubular t-shirt;Ideal White;4XL;94808;94766;26/05/2027;400;IB310X_94808_94766
 IB310X;iDeal150 Men's tubular t-shirt;Ideal White;4XL;94808;94766;24/06/2027;300;IB310X_94808_94766
 IB310X;iDeal150 Men's tubular t-shirt;Ideal White;4XL;94808;94766;;200;IB310X_94808_94766
+IB310X;iDeal150 Men's tubular t-shirt;Ideal White;5XL;94808;94768;28/12/2026;200;IB310X_94808_94768
 IB310X;iDeal150 Men's tubular t-shirt;Ideal White;5XL;94808;94768;26/04/2027;100;IB310X_94808_94768
 IB310X;iDeal150 Men's tubular t-shirt;Ideal White;5XL;94808;94768;26/05/2027;200;IB310X_94808_94768
 IB310X;iDeal150 Men's tubular t-shirt;Ideal White;5XL;94808;94768;;200;IB310X_94808_94768
@@ -1865,10 +1883,13 @@ IB312CX;iDeal150 Kids' t-shirt;Ideal Forest Green;10/12 years (10/12 ans);94891;
 IB312CX;iDeal150 Kids' t-shirt;Ideal Gold;8/10 years (8/10 ans);94895;94873;15/01/2027;500;IB312CX_94895_94873
 IB312CX;iDeal150 Kids' t-shirt;Ideal Gold;10/12 years (10/12 ans);94895;94877;15/01/2027;1100;IB312CX_94895_94877
 IB312CX;iDeal150 Kids' t-shirt;Ideal Gold;12/14 years (12/14 ans);94895;94879;15/01/2027;1100;IB312CX_94895_94879
+IB312CX;iDeal150 Kids' t-shirt;Ideal Navy;8/10 years (8/10 ans);94899;94873;28/12/2026;1100;IB312CX_94899_94873
 IB312CX;iDeal150 Kids' t-shirt;Ideal Navy;8/10 years (8/10 ans);94899;94873;29/01/2027;700;IB312CX_94899_94873
 IB312CX;iDeal150 Kids' t-shirt;Ideal Navy;8/10 years (8/10 ans);94899;94873;25/06/2027;1800;IB312CX_94899_94873
+IB312CX;iDeal150 Kids' t-shirt;Ideal Navy;10/12 years (10/12 ans);94899;94877;28/12/2026;1700;IB312CX_94899_94877
 IB312CX;iDeal150 Kids' t-shirt;Ideal Navy;10/12 years (10/12 ans);94899;94877;29/01/2027;900;IB312CX_94899_94877
 IB312CX;iDeal150 Kids' t-shirt;Ideal Navy;10/12 years (10/12 ans);94899;94877;25/06/2027;1900;IB312CX_94899_94877
+IB312CX;iDeal150 Kids' t-shirt;Ideal Navy;12/14 years (12/14 ans);94899;94879;28/12/2026;4900;IB312CX_94899_94879
 IB312CX;iDeal150 Kids' t-shirt;Ideal Navy;12/14 years (12/14 ans);94899;94879;29/01/2027;700;IB312CX_94899_94879
 IB312CX;iDeal150 Kids' t-shirt;Ideal Navy;12/14 years (12/14 ans);94899;94879;25/06/2027;700;IB312CX_94899_94879
 IB312CX;iDeal150 Kids' t-shirt;Ideal Orange;8/10 years (8/10 ans);94900;94873;15/01/2027;600;IB312CX_94900_94873
@@ -1908,6 +1929,7 @@ IB312X;iDeal150 Kids' t-shirt;Ideal White;12/14 years (12/14 ans);94911;94880;26
 IB312X;iDeal150 Kids' t-shirt;Ideal White;12/14 years (12/14 ans);94911;94880;25/06/2027;12300;IB312X_94911_94880
 IB313;iDeal150 Unisex LSL tubular t-shirt;Ideal White;XS;94967;94914;26/04/2027;150;IB313_94967_94914
 IB313;iDeal150 Unisex LSL tubular t-shirt;Ideal White;XS;94967;94914;25/06/2027;200;IB313_94967_94914
+IB313;iDeal150 Unisex LSL tubular t-shirt;Ideal White;S;94967;94915;28/12/2026;850;IB313_94967_94915
 IB313;iDeal150 Unisex LSL tubular t-shirt;Ideal White;S;94967;94915;11/02/2027;950;IB313_94967_94915
 IB313;iDeal150 Unisex LSL tubular t-shirt;Ideal White;S;94967;94915;26/04/2027;600;IB313_94967_94915
 IB313;iDeal150 Unisex LSL tubular t-shirt;Ideal White;S;94967;94915;25/06/2027;500;IB313_94967_94915
@@ -1954,6 +1976,7 @@ IB313C;iDeal150 Unisex LSL tubular t-shirt;Ideal Black;M;94943;94919;28/12/2026;
 IB313C;iDeal150 Unisex LSL tubular t-shirt;Ideal Black;M;94943;94919;26/04/2027;100;IB313C_94943_94919
 IB313C;iDeal150 Unisex LSL tubular t-shirt;Ideal Black;L;94943;94923;28/12/2026;2550;IB313C_94943_94923
 IB313C;iDeal150 Unisex LSL tubular t-shirt;Ideal Black;L;94943;94923;26/04/2027;1450;IB313C_94943_94923
+IB313C;iDeal150 Unisex LSL tubular t-shirt;Ideal Black;XL;94943;94925;28/12/2026;800;IB313C_94943_94925
 IB313C;iDeal150 Unisex LSL tubular t-shirt;Ideal Black;XL;94943;94925;26/04/2027;1250;IB313C_94943_94925
 IB313C;iDeal150 Unisex LSL tubular t-shirt;Ideal Black;XXL;94943;94929;28/12/2026;600;IB313C_94943_94929
 IB313C;iDeal150 Unisex LSL tubular t-shirt;Ideal Black;XXL;94943;94929;26/04/2027;300;IB313C_94943_94929
@@ -2013,12 +2036,14 @@ IB314;iDeal150 Kids' LSL t-shirt;Ideal White;12/14 years (12/14 ans);95001;96858
 IB314C;iDeal150 Kids' LSL t-shirt;Ideal Navy;6/8 years (6/8 ans);94993;94979;25/06/2027;300;IB314C_94993_94979
 IB314C;iDeal150 Kids' LSL t-shirt;Ideal Navy;10/12 years (10/12 ans);94993;96848;25/06/2027;900;IB314C_94993_96848
 IB314C;iDeal150 Kids' LSL t-shirt;Ideal Navy;12/14 years (12/14 ans);94993;96854;25/06/2027;2000;IB314C_94993_96854
+IB314C;iDeal150 Kids' LSL t-shirt;Ideal Red;8/10 years (8/10 ans);94997;96842;28/12/2026;500;IB314C_94997_96842
 IB314C;iDeal150 Kids' LSL t-shirt;Ideal Red;10/12 years (10/12 ans);94997;96848;28/12/2026;300;IB314C_94997_96848
 IB314C;iDeal150 Kids' LSL t-shirt;Ideal Red;12/14 years (12/14 ans);94997;96854;28/12/2026;300;IB314C_94997_96854
 IB314C;iDeal150 Kids' LSL t-shirt;Ideal Royal Blue;1/2 years (1/2 ans);94998;94969;25/06/2027;200;IB314C_94998_94969
 IB314C;iDeal150 Kids' LSL t-shirt;Ideal Royal Blue;2/4 years (2/4 ans);94998;94973;25/06/2027;300;IB314C_94998_94973
 IB314C;iDeal150 Kids' LSL t-shirt;Ideal Royal Blue;4/6 years (4/6 ans);94998;94975;25/06/2027;100;IB314C_94998_94975
 IB314C;iDeal150 Kids' LSL t-shirt;Ideal Royal Blue;6/8 years (6/8 ans);94998;94979;25/06/2027;900;IB314C_94998_94979
+IB314C;iDeal150 Kids' LSL t-shirt;Ideal Royal Blue;8/10 years (8/10 ans);94998;96842;28/12/2026;500;IB314C_94998_96842
 IB314C;iDeal150 Kids' LSL t-shirt;Ideal Royal Blue;8/10 years (8/10 ans);94998;96842;25/06/2027;100;IB314C_94998_96842
 IB314C;iDeal150 Kids' LSL t-shirt;Ideal Royal Blue;10/12 years (10/12 ans);94998;96848;28/12/2026;300;IB314C_94998_96848
 IB314C;iDeal150 Kids' LSL t-shirt;Ideal Royal Blue;10/12 years (10/12 ans);94998;96848;25/06/2027;100;IB314C_94998_96848
@@ -2049,6 +2074,7 @@ IB316A;iDeal170 Unisex tubular t-shirt;Ideal Oxford Grey;XXL;95033;95019;28/12/2
 IB316AX;iDeal170 Unisex tubular t-shirt;Ideal Oxford Grey;3XL;95034;95020;28/12/2026;150;IB316AX_95034_95020
 IB316AX;iDeal170 Unisex tubular t-shirt;Ideal Oxford Grey;4XL;95034;95024;28/12/2026;50;IB316AX_95034_95024
 IB316AX;iDeal170 Unisex tubular t-shirt;Ideal Oxford Grey;5XL;95034;95026;28/12/2026;50;IB316AX_95034_95026
+IB316C;iDeal170 Unisex tubular t-shirt;Ideal Black;S;95029;95006;28/12/2026;2000;IB316C_95029_95006
 IB316C;iDeal170 Unisex tubular t-shirt;Ideal Black;S;95029;95006;26/04/2027;11000;IB316C_95029_95006
 IB316C;iDeal170 Unisex tubular t-shirt;Ideal Black;S;95029;95006;26/05/2027;3000;IB316C_95029_95006
 IB316C;iDeal170 Unisex tubular t-shirt;Ideal Black;S;95029;95006;25/06/2027;4600;IB316C_95029_95006
@@ -2056,6 +2082,7 @@ IB316C;iDeal170 Unisex tubular t-shirt;Ideal Black;M;95029;95008;28/12/2026;1000
 IB316C;iDeal170 Unisex tubular t-shirt;Ideal Black;M;95029;95008;26/04/2027;1000;IB316C_95029_95008
 IB316C;iDeal170 Unisex tubular t-shirt;Ideal Black;M;95029;95008;26/05/2027;4800;IB316C_95029_95008
 IB316C;iDeal170 Unisex tubular t-shirt;Ideal Black;M;95029;95008;25/06/2027;7300;IB316C_95029_95008
+IB316C;iDeal170 Unisex tubular t-shirt;Ideal Black;L;95029;95012;28/12/2026;14400;IB316C_95029_95012
 IB316C;iDeal170 Unisex tubular t-shirt;Ideal Black;L;95029;95012;25/06/2027;1700;IB316C_95029_95012
 IB316C;iDeal170 Unisex tubular t-shirt;Ideal Black;XL;95029;95014;28/12/2026;11600;IB316C_95029_95014
 IB316C;iDeal170 Unisex tubular t-shirt;Ideal Black;XL;95029;95014;26/05/2027;3200;IB316C_95029_95014
@@ -2230,6 +2257,8 @@ IB320AX;iDeal190 Men's tubular t-shirt;Ideal Ash Heather;4XL;95069;95062;26/05/2
 IB320AX;iDeal190 Men's tubular t-shirt;Ideal Oxford Grey;3XL;95090;95061;28/12/2026;550;IB320AX_95090_95061
 IB320AX;iDeal190 Men's tubular t-shirt;Ideal Oxford Grey;3XL;95090;95061;11/02/2027;200;IB320AX_95090_95061
 IB320AX;iDeal190 Men's tubular t-shirt;Ideal Oxford Grey;3XL;95090;95061;25/06/2027;200;IB320AX_95090_95061
+IB320AX;iDeal190 Men's tubular t-shirt;Ideal Oxford Grey;4XL;95090;95062;28/12/2026;250;IB320AX_95090_95062
+IB320AX;iDeal190 Men's tubular t-shirt;Ideal Oxford Grey;5XL;95090;95067;28/12/2026;200;IB320AX_95090_95067
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Atoll Blue;XS;95071;95042;28/12/2026;200;IB320C_95071_95042
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Atoll Blue;XS;95071;95042;15/01/2027;200;IB320C_95071_95042
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Atoll Blue;S;95071;95046;15/01/2027;2070;IB320C_95071_95046
@@ -2317,6 +2346,7 @@ IB320C;iDeal190 Men's tubular t-shirt;Ideal Burgundy;L;95075;95052;26/05/2027;20
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Burgundy;XL;95075;95054;28/12/2026;500;IB320C_95075_95054
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Burgundy;XL;95075;95054;26/04/2027;500;IB320C_95075_95054
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Burgundy;XL;95075;95054;26/05/2027;1400;IB320C_95075_95054
+IB320C;iDeal190 Men's tubular t-shirt;Ideal Dark Grey;XS;95076;95042;28/12/2026;200;IB320C_95076_95042
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Dark Grey;XS;95076;95042;29/01/2027;100;IB320C_95076_95042
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Dark Grey;XS;95076;95042;26/04/2027;300;IB320C_95076_95042
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Dark Grey;XS;95076;95042;26/05/2027;500;IB320C_95076_95042
@@ -2345,6 +2375,7 @@ IB320C;iDeal190 Men's tubular t-shirt;Ideal Dark Grey;XL;95076;95054;29/01/2027;
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Dark Grey;XL;95076;95054;26/04/2027;3300;IB320C_95076_95054
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Dark Grey;XL;95076;95054;26/05/2027;4500;IB320C_95076_95054
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Dark Grey;XL;95076;95054;25/06/2027;3800;IB320C_95076_95054
+IB320C;iDeal190 Men's tubular t-shirt;Ideal Dark Grey;XXL;95076;95058;28/12/2026;900;IB320C_95076_95058
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Dark Grey;XXL;95076;95058;15/01/2027;1180;IB320C_95076_95058
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Dark Grey;XXL;95076;95058;29/01/2027;700;IB320C_95076_95058
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Dark Grey;XXL;95076;95058;26/04/2027;1300;IB320C_95076_95058
@@ -2532,6 +2563,7 @@ IB320C;iDeal190 Men's tubular t-shirt;Ideal Pacific Grey;XL;95092;95054;28/12/20
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Pacific Grey;XL;95092;95054;25/06/2027;600;IB320C_95092_95054
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Pacific Grey;XXL;95092;95058;28/12/2026;200;IB320C_95092_95058
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Pacific Grey;XXL;95092;95058;25/06/2027;700;IB320C_95092_95058
+IB320C;iDeal190 Men's tubular t-shirt;Ideal Red;XS;95097;95042;28/12/2026;200;IB320C_95097_95042
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Red;XS;95097;95042;29/01/2027;300;IB320C_95097_95042
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Red;XS;95097;95042;26/05/2027;400;IB320C_95097_95042
 IB320C;iDeal190 Men's tubular t-shirt;Ideal Red;XS;95097;95042;25/06/2027;200;IB320C_95097_95042
@@ -2689,6 +2721,7 @@ IB320CX;iDeal190 Men's tubular t-shirt;Ideal Black;3XL;95073;95059;26/04/2027;80
 IB320CX;iDeal190 Men's tubular t-shirt;Ideal Black;3XL;95073;95059;26/05/2027;1200;IB320CX_95073_95059
 IB320CX;iDeal190 Men's tubular t-shirt;Ideal Black;3XL;95073;95059;25/06/2027;150;IB320CX_95073_95059
 IB320CX;iDeal190 Men's tubular t-shirt;Ideal Black;3XL;95073;95059;;1000;IB320CX_95073_95059
+IB320CX;iDeal190 Men's tubular t-shirt;Ideal Black;4XL;95073;95063;28/12/2026;1150;IB320CX_95073_95063
 IB320CX;iDeal190 Men's tubular t-shirt;Ideal Black;4XL;95073;95063;07/01/2027;300;IB320CX_95073_95063
 IB320CX;iDeal190 Men's tubular t-shirt;Ideal Black;4XL;95073;95063;15/01/2027;50;IB320CX_95073_95063
 IB320CX;iDeal190 Men's tubular t-shirt;Ideal Black;4XL;95073;95063;11/02/2027;200;IB320CX_95073_95063
@@ -2810,6 +2843,7 @@ IB320CX;iDeal190 Men's tubular t-shirt;Ideal Sand;3XL;95100;95059;24/02/2027;50;
 IB320CX;iDeal190 Men's tubular t-shirt;Ideal Sand;3XL;95100;95059;26/03/2027;50;IB320CX_95100_95059
 IB320CX;iDeal190 Men's tubular t-shirt;Ideal Sand;3XL;95100;95059;26/05/2027;300;IB320CX_95100_95059
 IB320CX;iDeal190 Men's tubular t-shirt;Ideal Sand;3XL;95100;95059;25/06/2027;150;IB320CX_95100_95059
+IB320CX;iDeal190 Men's tubular t-shirt;Ideal Sand;4XL;95100;95063;28/12/2026;250;IB320CX_95100_95063
 IB320CX;iDeal190 Men's tubular t-shirt;Ideal Sand;4XL;95100;95063;15/01/2027;150;IB320CX_95100_95063
 IB320CX;iDeal190 Men's tubular t-shirt;Ideal Sand;4XL;95100;95063;29/01/2027;50;IB320CX_95100_95063
 IB320CX;iDeal190 Men's tubular t-shirt;Ideal Sand;4XL;95100;95063;26/03/2027;50;IB320CX_95100_95063
@@ -2859,12 +2893,14 @@ IB320X;iDeal190 Men's tubular t-shirt;Ideal White;5XL;95106;95066;26/04/2027;100
 IB320X;iDeal190 Men's tubular t-shirt;Ideal White;5XL;95106;95066;26/05/2027;50;IB320X_95106_95066
 IB320X;iDeal190 Men's tubular t-shirt;Ideal White;5XL;95106;95066;25/06/2027;50;IB320X_95106_95066
 IB320X;iDeal190 Men's tubular t-shirt;Ideal White;5XL;95106;95066;;150;IB320X_95106_95066
+IB321;iDeal190 Ladies' t-shirt;Ideal White;XS;95157;95110;28/12/2026;300;IB321_95157_95110
 IB321;iDeal190 Ladies' t-shirt;Ideal White;XS;95157;95110;15/01/2027;1070;IB321_95157_95110
 IB321;iDeal190 Ladies' t-shirt;Ideal White;XS;95157;95110;24/02/2027;300;IB321_95157_95110
 IB321;iDeal190 Ladies' t-shirt;Ideal White;XS;95157;95110;26/03/2027;100;IB321_95157_95110
 IB321;iDeal190 Ladies' t-shirt;Ideal White;XS;95157;95110;26/04/2027;200;IB321_95157_95110
 IB321;iDeal190 Ladies' t-shirt;Ideal White;XS;95157;95110;26/05/2027;100;IB321_95157_95110
 IB321;iDeal190 Ladies' t-shirt;Ideal White;XS;95157;95110;25/06/2027;300;IB321_95157_95110
+IB321;iDeal190 Ladies' t-shirt;Ideal White;S;95157;95111;28/12/2026;1000;IB321_95157_95111
 IB321;iDeal190 Ladies' t-shirt;Ideal White;S;95157;95111;15/01/2027;1560;IB321_95157_95111
 IB321;iDeal190 Ladies' t-shirt;Ideal White;S;95157;95111;24/02/2027;2200;IB321_95157_95111
 IB321;iDeal190 Ladies' t-shirt;Ideal White;S;95157;95111;26/03/2027;600;IB321_95157_95111
@@ -2878,6 +2914,7 @@ IB321;iDeal190 Ladies' t-shirt;Ideal White;M;95157;95116;26/03/2027;700;IB321_95
 IB321;iDeal190 Ladies' t-shirt;Ideal White;M;95157;95116;26/04/2027;3900;IB321_95157_95116
 IB321;iDeal190 Ladies' t-shirt;Ideal White;M;95157;95116;26/05/2027;900;IB321_95157_95116
 IB321;iDeal190 Ladies' t-shirt;Ideal White;M;95157;95116;25/06/2027;2300;IB321_95157_95116
+IB321;iDeal190 Ladies' t-shirt;Ideal White;L;95157;95117;28/12/2026;800;IB321_95157_95117
 IB321;iDeal190 Ladies' t-shirt;Ideal White;L;95157;95117;15/01/2027;1260;IB321_95157_95117
 IB321;iDeal190 Ladies' t-shirt;Ideal White;L;95157;95117;24/02/2027;1700;IB321_95157_95117
 IB321;iDeal190 Ladies' t-shirt;Ideal White;L;95157;95117;26/03/2027;500;IB321_95157_95117
@@ -2949,6 +2986,7 @@ IB322;iDeal190 Kids' t-shirt;Ideal White;1/2 years (1/2 ans);95208;95161;11/02/2
 IB322;iDeal190 Kids' t-shirt;Ideal White;1/2 years (1/2 ans);95208;95161;26/04/2027;800;IB322_95208_95161
 IB322;iDeal190 Kids' t-shirt;Ideal White;1/2 years (1/2 ans);95208;95161;26/05/2027;1000;IB322_95208_95161
 IB322;iDeal190 Kids' t-shirt;Ideal White;1/2 years (1/2 ans);95208;95161;25/06/2027;200;IB322_95208_95161
+IB322;iDeal190 Kids' t-shirt;Ideal White;2/4 years (2/4 ans);95208;95162;28/12/2026;1802;IB322_95208_95162
 IB322;iDeal190 Kids' t-shirt;Ideal White;2/4 years (2/4 ans);95208;95162;15/01/2027;1900;IB322_95208_95162
 IB322;iDeal190 Kids' t-shirt;Ideal White;2/4 years (2/4 ans);95208;95162;26/04/2027;1600;IB322_95208_95162
 IB322;iDeal190 Kids' t-shirt;Ideal White;2/4 years (2/4 ans);95208;95162;26/05/2027;2000;IB322_95208_95162
@@ -3020,6 +3058,7 @@ IB322C;iDeal190 Kids' t-shirt;Ideal Navy;4/6 years (4/6 ans);95196;95166;28/12/2
 IB322C;iDeal190 Kids' t-shirt;Ideal Navy;4/6 years (4/6 ans);95196;95166;15/01/2027;700;IB322C_95196_95166
 IB322C;iDeal190 Kids' t-shirt;Ideal Navy;4/6 years (4/6 ans);95196;95166;26/05/2027;900;IB322C_95196_95166
 IB322C;iDeal190 Kids' t-shirt;Ideal Navy;4/6 years (4/6 ans);95196;95166;25/06/2027;1100;IB322C_95196_95166
+IB322C;iDeal190 Kids' t-shirt;Ideal Navy;6/8 years (6/8 ans);95196;95170;28/12/2026;700;IB322C_95196_95170
 IB322C;iDeal190 Kids' t-shirt;Ideal Navy;6/8 years (6/8 ans);95196;95170;15/01/2027;1700;IB322C_95196_95170
 IB322C;iDeal190 Kids' t-shirt;Ideal Navy;6/8 years (6/8 ans);95196;95170;26/05/2027;400;IB322C_95196_95170
 IB322C;iDeal190 Kids' t-shirt;Ideal Navy;6/8 years (6/8 ans);95196;95170;25/06/2027;1200;IB322C_95196_95170
@@ -3071,6 +3110,7 @@ IB322CX;iDeal190 Kids' t-shirt;Ideal Gold;12/14 years (12/14 ans);95193;95177;26
 IB322CX;iDeal190 Kids' t-shirt;Ideal Kelly Green;8/10 years (8/10 ans);95194;95171;26/03/2027;900;IB322CX_95194_95171
 IB322CX;iDeal190 Kids' t-shirt;Ideal Kelly Green;10/12 years (10/12 ans);95194;95175;26/03/2027;900;IB322CX_95194_95175
 IB322CX;iDeal190 Kids' t-shirt;Ideal Kelly Green;12/14 years (12/14 ans);95194;95177;26/03/2027;700;IB322CX_95194_95177
+IB322CX;iDeal190 Kids' t-shirt;Ideal Navy;8/10 years (8/10 ans);95197;95171;28/12/2026;3700;IB322CX_95197_95171
 IB322CX;iDeal190 Kids' t-shirt;Ideal Navy;8/10 years (8/10 ans);95197;95171;15/01/2027;1100;IB322CX_95197_95171
 IB322CX;iDeal190 Kids' t-shirt;Ideal Navy;8/10 years (8/10 ans);95197;95171;25/06/2027;1200;IB322CX_95197_95171
 IB322CX;iDeal190 Kids' t-shirt;Ideal Navy;10/12 years (10/12 ans);95197;95175;28/12/2026;4800;IB322CX_95197_95175
@@ -3144,6 +3184,7 @@ IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Ash Heather;L;95237;95220;26/04
 IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Ash Heather;XL;95237;95222;11/02/2027;400;IB323A_95237_95222
 IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Ash Heather;XL;95237;95222;26/04/2027;700;IB323A_95237_95222
 IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;XS;95257;95210;25/06/2027;100;IB323A_95257_95210
+IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;S;95257;95214;28/12/2026;150;IB323A_95257_95214
 IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;S;95257;95214;11/02/2027;50;IB323A_95257_95214
 IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;S;95257;95214;26/05/2027;200;IB323A_95257_95214
 IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;S;95257;95214;25/06/2027;50;IB323A_95257_95214
@@ -3156,6 +3197,7 @@ IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;L;95257;95220;25/06
 IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;XL;95257;95222;11/02/2027;750;IB323A_95257_95222
 IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;XL;95257;95222;26/04/2027;200;IB323A_95257_95222
 IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;XL;95257;95222;25/06/2027;550;IB323A_95257_95222
+IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;XXL;95257;95226;28/12/2026;100;IB323A_95257_95226
 IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;XXL;95257;95226;11/02/2027;400;IB323A_95257_95226
 IB323A;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;XXL;95257;95226;25/06/2027;150;IB323A_95257_95226
 IB323AX;iDeal190 Unisex LSL tubular t-shirt;Ideal Oxford Grey;3XL;95258;95230;28/12/2026;100;IB323AX_95258_95230
@@ -3205,8 +3247,10 @@ IB323C;iDeal190 Unisex LSL tubular t-shirt;Ideal Gold;XL;95250;95223;26/04/2027;
 IB323C;iDeal190 Unisex LSL tubular t-shirt;Ideal Gold;XXL;95250;95227;28/12/2026;250;IB323C_95250_95227
 IB323C;iDeal190 Unisex LSL tubular t-shirt;Ideal Gold;XXL;95250;95227;26/04/2027;350;IB323C_95250_95227
 IB323C;iDeal190 Unisex LSL tubular t-shirt;Ideal Kelly Green;S;95252;95215;28/12/2026;200;IB323C_95252_95215
+IB323C;iDeal190 Unisex LSL tubular t-shirt;Ideal Kelly Green;M;95252;95217;28/12/2026;150;IB323C_95252_95217
 IB323C;iDeal190 Unisex LSL tubular t-shirt;Ideal Kelly Green;L;95252;95221;28/12/2026;250;IB323C_95252_95221
 IB323C;iDeal190 Unisex LSL tubular t-shirt;Ideal Kelly Green;XXL;95252;95227;28/12/2026;200;IB323C_95252_95227
+IB323C;iDeal190 Unisex LSL tubular t-shirt;Ideal Navy;XS;95254;95211;28/12/2026;450;IB323C_95254_95211
 IB323C;iDeal190 Unisex LSL tubular t-shirt;Ideal Navy;XS;95254;95211;25/06/2027;150;IB323C_95254_95211
 IB323C;iDeal190 Unisex LSL tubular t-shirt;Ideal Navy;S;95254;95215;28/12/2026;650;IB323C_95254_95215
 IB323C;iDeal190 Unisex LSL tubular t-shirt;Ideal Navy;S;95254;95215;26/04/2027;550;IB323C_95254_95215
@@ -3266,6 +3310,7 @@ IB323CX;iDeal190 Unisex LSL tubular t-shirt;Ideal Navy;3XL;95253;95228;28/12/202
 IB323CX;iDeal190 Unisex LSL tubular t-shirt;Ideal Navy;3XL;95253;95228;26/04/2027;650;IB323CX_95253_95228
 IB323CX;iDeal190 Unisex LSL tubular t-shirt;Ideal Navy;3XL;95253;95228;26/05/2027;250;IB323CX_95253_95228
 IB323CX;iDeal190 Unisex LSL tubular t-shirt;Ideal Navy;3XL;95253;95228;25/06/2027;500;IB323CX_95253_95228
+IB323CX;iDeal190 Unisex LSL tubular t-shirt;Ideal Navy;4XL;95253;95232;28/12/2026;250;IB323CX_95253_95232
 IB323CX;iDeal190 Unisex LSL tubular t-shirt;Ideal Navy;4XL;95253;95232;26/04/2027;200;IB323CX_95253_95232
 IB323CX;iDeal190 Unisex LSL tubular t-shirt;Ideal Navy;4XL;95253;95232;26/05/2027;150;IB323CX_95253_95232
 IB323CX;iDeal190 Unisex LSL tubular t-shirt;Ideal Navy;5XL;95253;95234;28/12/2026;300;IB323CX_95253_95234
@@ -3464,6 +3509,7 @@ IB400C;Unisex basic round neck tubular sweatshirt;Ideal Navy;XXL;95300;95284;26/
 IB400C;Unisex basic round neck tubular sweatshirt;Ideal Navy;XXL;95300;95284;28/07/2027;600;IB400C_95300_95284
 IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;XS;95302;95268;28/12/2026;100;IB400C_95302_95268
 IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;S;95302;95272;28/12/2026;500;IB400C_95302_95272
+IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;M;95302;95274;28/12/2026;900;IB400C_95302_95274
 IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;M;95302;95274;16/03/2027;800;IB400C_95302_95274
 IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;M;95302;95274;26/05/2027;200;IB400C_95302_95274
 IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;L;95302;95278;28/12/2026;975;IB400C_95302_95278
@@ -3472,6 +3518,7 @@ IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;L;95302;95278;26/
 IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;XL;95302;95280;28/12/2026;550;IB400C_95302_95280
 IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;XL;95302;95280;16/03/2027;650;IB400C_95302_95280
 IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;XL;95302;95280;26/05/2027;450;IB400C_95302_95280
+IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;XXL;95302;95284;28/12/2026;175;IB400C_95302_95284
 IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;XXL;95302;95284;16/03/2027;200;IB400C_95302_95284
 IB400C;Unisex basic round neck tubular sweatshirt;Ideal Orange;XXL;95302;95284;26/05/2027;150;IB400C_95302_95284
 IB400C;Unisex basic round neck tubular sweatshirt;Ideal Red;XS;95305;95268;26/05/2027;349;IB400C_95305_95268
@@ -3708,6 +3755,7 @@ IB402C;Unisex basic hoodie tubular sweatshirt;Ideal Orange;S;95371;95341;28/12/2
 IB402C;Unisex basic hoodie tubular sweatshirt;Ideal Orange;S;95371;95341;26/05/2027;150;IB402C_95371_95341
 IB402C;Unisex basic hoodie tubular sweatshirt;Ideal Orange;M;95371;95343;28/12/2026;225;IB402C_95371_95343
 IB402C;Unisex basic hoodie tubular sweatshirt;Ideal Orange;M;95371;95343;26/05/2027;300;IB402C_95371_95343
+IB402C;Unisex basic hoodie tubular sweatshirt;Ideal Orange;L;95371;95347;28/12/2026;600;IB402C_95371_95347
 IB402C;Unisex basic hoodie tubular sweatshirt;Ideal Orange;L;95371;95347;26/05/2027;375;IB402C_95371_95347
 IB402C;Unisex basic hoodie tubular sweatshirt;Ideal Orange;XL;95371;95349;28/12/2026;400;IB402C_95371_95349
 IB402C;Unisex basic hoodie tubular sweatshirt;Ideal Orange;XL;95371;95349;26/05/2027;300;IB402C_95371_95349
@@ -3765,6 +3813,7 @@ IB402CX;Unisex basic hoodie tubular sweatshirt;Ideal Red;4XL;95375;95358;28/07/2
 IB402CX;Unisex basic hoodie tubular sweatshirt;Ideal Royal Blue;3XL;95376;95354;28/01/2027;95;IB402CX_95376_95354
 IB402CX;Unisex basic hoodie tubular sweatshirt;Ideal Royal Blue;3XL;95376;95354;26/02/2027;5;IB402CX_95376_95354
 IB402CX;Unisex basic hoodie tubular sweatshirt;Ideal Royal Blue;4XL;95376;95358;28/01/2027;80;IB402CX_95376_95358
+IB402X;Unisex basic hoodie tubular sweatshirt;Ideal White;3XL;95378;95355;28/12/2026;75;IB402X_95378_95355
 IB402X;Unisex basic hoodie tubular sweatshirt;Ideal White;3XL;95378;95355;26/05/2027;50;IB402X_95378_95355
 IB403A;Kids' basic hoodie sweatshirt;Ideal Oxford Grey;2/4 years (2/4 ans);95401;95380;26/05/2027;275;IB403A_95401_95380
 IB403A;Kids' basic hoodie sweatshirt;Ideal Oxford Grey;4/6 years (4/6 ans);95401;95384;26/05/2027;225;IB403A_95401_95384
@@ -3934,6 +3983,8 @@ IB411;Ladies' basic softshell jacket;Ideal Red;M;95428;95419;;350;IB411_95428_95
 IB411;Ladies' basic softshell jacket;Ideal Red;L;95428;95420;;420;IB411_95428_95420
 IB411;Ladies' basic softshell jacket;Ideal Red;XL;95428;95421;;280;IB411_95428_95421
 IB411;Ladies' basic softshell jacket;Ideal Red;XXL;95428;95422;;140;IB411_95428_95422
+IB413;Unisex basic softshell bodywarmer;Ideal Black;XS;95438;95430;28/12/2026;640;IB413_95438_95430
+IB413;Unisex basic softshell bodywarmer;Ideal Black;S;95438;95431;28/12/2026;1698;IB413_95438_95431
 IB413;Unisex basic softshell bodywarmer;Ideal Black;S;95438;95431;11/01/2027;440;IB413_95438_95431
 IB413;Unisex basic softshell bodywarmer;Ideal Black;S;95438;95431;26/05/2027;180;IB413_95438_95431
 IB413;Unisex basic softshell bodywarmer;Ideal Black;M;95438;95432;28/12/2026;3240;IB413_95438_95432
@@ -3947,6 +3998,7 @@ IB413;Unisex basic softshell bodywarmer;Ideal Black;XL;95438;95434;11/01/2027;61
 IB413;Unisex basic softshell bodywarmer;Ideal Black;XL;95438;95434;26/05/2027;520;IB413_95438_95434
 IB413;Unisex basic softshell bodywarmer;Ideal Black;XXL;95438;95435;28/12/2026;1400;IB413_95438_95435
 IB413;Unisex basic softshell bodywarmer;Ideal Black;XXL;95438;95435;11/01/2027;750;IB413_95438_95435
+IB413;Unisex basic softshell bodywarmer;Ideal Black;3XL;95438;95436;28/12/2026;580;IB413_95438_95436
 IB413;Unisex basic softshell bodywarmer;Ideal Black;3XL;95438;95436;11/01/2027;100;IB413_95438_95436
 IB413;Unisex basic softshell bodywarmer;Ideal Black;4XL;95438;95437;28/12/2026;400;IB413_95438_95437
 IB413;Unisex basic softshell bodywarmer;Ideal Dark Grey;XS;95439;95430;28/12/2026;150;IB413_95439_95430
@@ -4042,9 +4094,11 @@ IB6172;Men's padded bodywarmer;Dark Grey;4XL;95451;95449;;90;IB6172_95451_95449
 IB6172;Men's padded bodywarmer;Ideal Red;S;95452;95443;24/06/2027;840;IB6172_95452_95443
 IB6172;Men's padded bodywarmer;Ideal Red;M;95452;95444;28/12/2026;1065;IB6172_95452_95444
 IB6172;Men's padded bodywarmer;Ideal Red;M;95452;95444;24/06/2027;525;IB6172_95452_95444
+IB6172;Men's padded bodywarmer;Ideal Red;L;95452;95445;28/12/2026;1815;IB6172_95452_95445
 IB6172;Men's padded bodywarmer;Ideal Red;L;95452;95445;24/06/2027;450;IB6172_95452_95445
 IB6172;Men's padded bodywarmer;Ideal Red;XL;95452;95446;28/12/2026;1395;IB6172_95452_95446
 IB6172;Men's padded bodywarmer;Ideal Red;XL;95452;95446;24/06/2027;600;IB6172_95452_95446
+IB6172;Men's padded bodywarmer;Ideal Red;XXL;95452;95447;28/12/2026;1200;IB6172_95452_95447
 IB6172;Men's padded bodywarmer;Ideal Red;XXL;95452;95447;24/06/2027;60;IB6172_95452_95447
 IB6172;Men's padded bodywarmer;Ideal Red;3XL;95452;95448;28/12/2026;240;IB6172_95452_95448
 IB6172;Men's padded bodywarmer;Ideal Red;3XL;95452;95448;24/06/2027;345;IB6172_95452_95448
@@ -4092,6 +4146,7 @@ IB6172;Men's padded bodywarmer;Ideal Urban Khaki;XXL;95454;95447;;210;IB6172_954
 IB6172;Men's padded bodywarmer;Ideal Urban Khaki;3XL;95454;95448;04/01/2027;165;IB6172_95454_95448
 IB6172;Men's padded bodywarmer;Ideal Urban Khaki;3XL;95454;95448;24/06/2027;165;IB6172_95454_95448
 IB6172;Men's padded bodywarmer;Ideal Urban Khaki;3XL;95454;95448;;30;IB6172_95454_95448
+IB6172;Men's padded bodywarmer;Ideal Urban Khaki;4XL;95454;95449;28/12/2026;75;IB6172_95454_95449
 IB6172;Men's padded bodywarmer;Ideal Urban Khaki;4XL;95454;95449;04/01/2027;24;IB6172_95454_95449
 IB6172;Men's padded bodywarmer;Ideal Urban Khaki;4XL;95454;95449;24/06/2027;120;IB6172_95454_95449
 IB6172;Men's padded bodywarmer;Navy;S;95455;95443;28/12/2026;1470;IB6172_95455_95443
@@ -4123,10 +4178,13 @@ IB6172;Men's padded bodywarmer;Navy;4XL;95455;95449;;960;IB6172_95455_95449
 IB6173;Ladies padded Bodywarmer;Black;XS;95462;95456;28/12/2026;225;IB6173_95462_95456
 IB6173;Ladies padded Bodywarmer;Black;XS;95462;95456;24/06/2027;600;IB6173_95462_95456
 IB6173;Ladies padded Bodywarmer;Black;XS;95462;95456;;255;IB6173_95462_95456
+IB6173;Ladies padded Bodywarmer;Black;S;95462;95457;28/12/2026;2265;IB6173_95462_95457
 IB6173;Ladies padded Bodywarmer;Black;S;95462;95457;24/06/2027;630;IB6173_95462_95457
 IB6173;Ladies padded Bodywarmer;Black;S;95462;95457;;990;IB6173_95462_95457
+IB6173;Ladies padded Bodywarmer;Black;M;95462;95458;28/12/2026;3300;IB6173_95462_95458
 IB6173;Ladies padded Bodywarmer;Black;M;95462;95458;24/06/2027;690;IB6173_95462_95458
 IB6173;Ladies padded Bodywarmer;Black;M;95462;95458;;1950;IB6173_95462_95458
+IB6173;Ladies padded Bodywarmer;Black;L;95462;95459;28/12/2026;2610;IB6173_95462_95459
 IB6173;Ladies padded Bodywarmer;Black;L;95462;95459;24/06/2027;120;IB6173_95462_95459
 IB6173;Ladies padded Bodywarmer;Black;L;95462;95459;;1560;IB6173_95462_95459
 IB6173;Ladies padded Bodywarmer;Black;XL;95462;95460;28/12/2026;915;IB6173_95462_95460
@@ -4143,21 +4201,27 @@ IB6173;Ladies padded Bodywarmer;Dark Grey;M;95463;95458;28/12/2026;1695;IB6173_9
 IB6173;Ladies padded Bodywarmer;Dark Grey;M;95463;95458;24/06/2027;750;IB6173_95463_95458
 IB6173;Ladies padded Bodywarmer;Dark Grey;L;95463;95459;28/12/2026;1395;IB6173_95463_95459
 IB6173;Ladies padded Bodywarmer;Dark Grey;L;95463;95459;24/06/2027;480;IB6173_95463_95459
+IB6173;Ladies padded Bodywarmer;Dark Grey;XL;95463;95460;28/12/2026;1200;IB6173_95463_95460
 IB6173;Ladies padded Bodywarmer;Dark Grey;XXL;95463;95461;28/12/2026;495;IB6173_95463_95461
 IB6173;Ladies padded Bodywarmer;Ideal Red;XS;95464;95456;28/12/2026;285;IB6173_95464_95456
 IB6173;Ladies padded Bodywarmer;Ideal Red;S;95464;95457;28/12/2026;870;IB6173_95464_95457
+IB6173;Ladies padded Bodywarmer;Ideal Red;M;95464;95458;28/12/2026;1004;IB6173_95464_95458
 IB6173;Ladies padded Bodywarmer;Ideal Red;L;95464;95459;28/12/2026;747;IB6173_95464_95459
+IB6173;Ladies padded Bodywarmer;Ideal Red;XL;95464;95460;28/12/2026;419;IB6173_95464_95460
 IB6173;Ladies padded Bodywarmer;Ideal Red;XXL;95464;95461;28/12/2026;240;IB6173_95464_95461
 IB6173;Ladies padded Bodywarmer;Ideal Royal Blue;XS;95465;95456;28/12/2026;225;IB6173_95465_95456
 IB6173;Ladies padded Bodywarmer;Ideal Royal Blue;S;95465;95457;28/12/2026;450;IB6173_95465_95457
 IB6173;Ladies padded Bodywarmer;Ideal Royal Blue;M;95465;95458;28/12/2026;900;IB6173_95465_95458
+IB6173;Ladies padded Bodywarmer;Ideal Royal Blue;L;95465;95459;28/12/2026;765;IB6173_95465_95459
 IB6173;Ladies padded Bodywarmer;Ideal Royal Blue;XL;95465;95460;28/12/2026;570;IB6173_95465_95460
 IB6173;Ladies padded Bodywarmer;Ideal Royal Blue;XXL;95465;95461;28/12/2026;330;IB6173_95465_95461
+IB6173;Ladies padded Bodywarmer;Ideal Urban Khaki;XS;95466;95456;28/12/2026;180;IB6173_95466_95456
 IB6173;Ladies padded Bodywarmer;Ideal Urban Khaki;XS;95466;95456;24/06/2027;30;IB6173_95466_95456
 IB6173;Ladies padded Bodywarmer;Ideal Urban Khaki;S;95466;95457;28/12/2026;360;IB6173_95466_95457
 IB6173;Ladies padded Bodywarmer;Ideal Urban Khaki;S;95466;95457;24/06/2027;690;IB6173_95466_95457
 IB6173;Ladies padded Bodywarmer;Ideal Urban Khaki;M;95466;95458;28/12/2026;1005;IB6173_95466_95458
 IB6173;Ladies padded Bodywarmer;Ideal Urban Khaki;M;95466;95458;24/06/2027;600;IB6173_95466_95458
+IB6173;Ladies padded Bodywarmer;Ideal Urban Khaki;L;95466;95459;28/12/2026;495;IB6173_95466_95459
 IB6173;Ladies padded Bodywarmer;Ideal Urban Khaki;L;95466;95459;24/06/2027;600;IB6173_95466_95459
 IB6173;Ladies padded Bodywarmer;Ideal Urban Khaki;XL;95466;95460;28/12/2026;225;IB6173_95466_95460
 IB6173;Ladies padded Bodywarmer;Ideal Urban Khaki;XL;95466;95460;24/06/2027;300;IB6173_95466_95460
@@ -4196,6 +4260,7 @@ IB6174;Kids' padded bodywarmer;Navy;8/10 years (8/10 ans);95473;95469;;480;IB617
 IB6174;Kids' padded bodywarmer;Navy;10/12 years (10/12 ans);95473;95470;28/12/2026;210;IB6174_95473_95470
 IB6174;Kids' padded bodywarmer;Navy;10/12 years (10/12 ans);95473;95470;24/06/2027;1620;IB6174_95473_95470
 IB6174;Kids' padded bodywarmer;Navy;10/12 years (10/12 ans);95473;95470;;435;IB6174_95473_95470
+IB6174;Kids' padded bodywarmer;Navy;12/14 years (12/14 ans);95473;95471;28/12/2026;750;IB6174_95473_95471
 IB6174;Kids' padded bodywarmer;Navy;12/14 years (12/14 ans);95473;95471;24/06/2027;390;IB6174_95473_95471
 IB6174;Kids' padded bodywarmer;Navy;12/14 years (12/14 ans);95473;95471;;450;IB6174_95473_95471
 IB6175;Men's padded jacket;Black;S;95481;95474;28/12/2026;375;IB6175_95481_95474
@@ -4229,6 +4294,7 @@ IB6175;Men's padded jacket;Navy;M;95483;95475;28/12/2026;660;IB6175_95483_95475
 IB6175;Men's padded jacket;Navy;M;95483;95475;;1890;IB6175_95483_95475
 IB6175;Men's padded jacket;Navy;L;95483;95476;28/12/2026;1260;IB6175_95483_95476
 IB6175;Men's padded jacket;Navy;L;95483;95476;;1650;IB6175_95483_95476
+IB6175;Men's padded jacket;Navy;XL;95483;95477;28/12/2026;555;IB6175_95483_95477
 IB6175;Men's padded jacket;Navy;XL;95483;95477;;930;IB6175_95483_95477
 IB6175;Men's padded jacket;Navy;XXL;95483;95478;28/12/2026;270;IB6175_95483_95478
 IB6175;Men's padded jacket;Navy;XXL;95483;95478;;450;IB6175_95483_95478
@@ -4268,6 +4334,7 @@ IB800;Unisex cotton apron;Ideal Navy;One Size;98712;98707;28/12/2026;14400;IB800
 IB800;Unisex cotton apron;Ideal Orange;One Size;98713;98707;28/12/2026;1400;IB800_98713_98707
 IB800;Unisex cotton apron;Ideal Red;One Size;98714;98707;28/12/2026;6000;IB800_98714_98707
 IB800;Unisex cotton apron;Ideal Royal Blue;One Size;98715;98707;28/12/2026;2400;IB800_98715_98707
+IB800;Unisex cotton apron;Ideal Sand;One Size;98716;98707;28/12/2026;5100;IB800_98716_98707
 IB800;Unisex cotton apron;Ideal Taupe;One Size;98717;98707;28/12/2026;5700;IB800_98717_98707
 IB800;Unisex cotton apron;Ideal White;One Size;98718;98707;28/12/2026;4400;IB800_98718_98707
 IB900;Unisex basic polar fleece;Ideal Black;XS;95502;95493;28/12/2026;640;IB900_95502_95493
@@ -4294,7 +4361,9 @@ IB900;Unisex basic polar fleece;Ideal Dark Grey;XS;95503;95493;28/12/2026;140;IB
 IB900;Unisex basic polar fleece;Ideal Dark Grey;XS;95503;95493;26/05/2027;140;IB900_95503_95493
 IB900;Unisex basic polar fleece;Ideal Dark Grey;S;95503;95494;28/12/2026;590;IB900_95503_95494
 IB900;Unisex basic polar fleece;Ideal Dark Grey;M;95503;95495;28/12/2026;1580;IB900_95503_95495
+IB900;Unisex basic polar fleece;Ideal Dark Grey;L;95503;95496;28/12/2026;1870;IB900_95503_95496
 IB900;Unisex basic polar fleece;Ideal Dark Grey;L;95503;95496;26/05/2027;1300;IB900_95503_95496
+IB900;Unisex basic polar fleece;Ideal Dark Grey;XL;95503;95497;28/12/2026;470;IB900_95503_95497
 IB900;Unisex basic polar fleece;Ideal Dark Grey;XL;95503;95497;26/05/2027;1400;IB900_95503_95497
 IB900;Unisex basic polar fleece;Ideal Dark Grey;XXL;95503;95498;28/12/2026;380;IB900_95503_95498
 IB900;Unisex basic polar fleece;Ideal Dark Grey;XXL;95503;95498;26/05/2027;290;IB900_95503_95498
@@ -4305,6 +4374,7 @@ IB900;Unisex basic polar fleece;Ideal Dark Grey;5XL;95503;95501;28/12/2026;80;IB
 IB900;Unisex basic polar fleece;Ideal Forest Green;XS;95504;95493;28/12/2026;50;IB900_95504_95493
 IB900;Unisex basic polar fleece;Ideal Forest Green;S;95504;95494;28/12/2026;40;IB900_95504_95494
 IB900;Unisex basic polar fleece;Ideal Forest Green;S;95504;95494;25/03/2027;100;IB900_95504_95494
+IB900;Unisex basic polar fleece;Ideal Forest Green;M;95504;95495;28/12/2026;50;IB900_95504_95495
 IB900;Unisex basic polar fleece;Ideal Forest Green;M;95504;95495;25/03/2027;450;IB900_95504_95495
 IB900;Unisex basic polar fleece;Ideal Forest Green;M;95504;95495;26/05/2027;480;IB900_95504_95495
 IB900;Unisex basic polar fleece;Ideal Forest Green;L;95504;95496;25/03/2027;930;IB900_95504_95496
@@ -4329,8 +4399,10 @@ IB900;Unisex basic polar fleece;Ideal Navy;M;95505;95495;25/03/2027;3700;IB900_9
 IB900;Unisex basic polar fleece;Ideal Navy;L;95505;95496;28/12/2026;7190;IB900_95505_95496
 IB900;Unisex basic polar fleece;Ideal Navy;L;95505;95496;11/01/2027;6470;IB900_95505_95496
 IB900;Unisex basic polar fleece;Ideal Navy;L;95505;95496;25/03/2027;4050;IB900_95505_95496
+IB900;Unisex basic polar fleece;Ideal Navy;XL;95505;95497;28/12/2026;4550;IB900_95505_95497
 IB900;Unisex basic polar fleece;Ideal Navy;XL;95505;95497;11/01/2027;3550;IB900_95505_95497
 IB900;Unisex basic polar fleece;Ideal Navy;XL;95505;95497;25/03/2027;7220;IB900_95505_95497
+IB900;Unisex basic polar fleece;Ideal Navy;XXL;95505;95498;28/12/2026;2360;IB900_95505_95498
 IB900;Unisex basic polar fleece;Ideal Navy;XXL;95505;95498;11/01/2027;2090;IB900_95505_95498
 IB900;Unisex basic polar fleece;Ideal Navy;XXL;95505;95498;25/03/2027;1580;IB900_95505_95498
 IB900;Unisex basic polar fleece;Ideal Navy;3XL;95505;95499;28/12/2026;680;IB900_95505_95499
